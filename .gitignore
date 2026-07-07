@@ -1,0 +1,24 @@
+# dependencies & build output
+node_modules/
+client/node_modules/
+client/dist/
+
+# ── ALL local & personal data — never commit ──────────────────────────────
+# Holdings DB, backups, NAV cache, uploaded broker files, and your personal
+# portfolio marker config all live under data/. The app recreates this folder
+# on first run, so nothing here needs to be in the repo.
+data/
+
+# OS / editor / logs
+.DS_Store
+*.log
+Thumbs.db
+
+# local env / secrets
+.env
+.env.*
+
+# Editor / tool-specific config (not part of the app)
+.claude/
+.vscode/
+.idea/
